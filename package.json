@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jotp-chrome/jotp-worker.git"
+  },
+  "homepage": "https://github.com/jotp-chrome/jotp#readme",
+  "bugs": {
+    "url": "https://github.com/jotp-chrome/jotp-worker/issues"
+  },
   "engines": {
     "node": ">=22"
   },
