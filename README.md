@@ -1,8 +1,8 @@
-# JOTP private sync Worker
+# JOTP encrypted sync Worker
 
 Project overview and client: [jotp-chrome/jotp](https://github.com/jotp-chrome/jotp) · [jotp-client](https://github.com/jotp-chrome/jotp-client).
 
-Deploy this directory as a separate Cloudflare Worker. The deployment creates a SQLite-backed Durable Object for one JOTP vault. No database resource needs to be created by hand.
+Deploy this directory as a separate, self-hosted Cloudflare Worker. The deployment creates a SQLite-backed Durable Object for one JOTP vault. No database resource needs to be created by hand.
 
 ```sh
 npx wrangler login

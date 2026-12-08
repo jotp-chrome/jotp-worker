@@ -1,6 +1,7 @@
 {
   "name": "jotp-sync",
   "version": "1.0.0",
+  "description": "Encrypted JOTP sync Worker",
   "private": true,
   "type": "module",
   "repository": {
